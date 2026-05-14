@@ -1,0 +1,3168 @@
+{
+  "asset_file": "CAB-16e852a5c861d195727b245d594bab88",
+  "container_paths": [
+    "1884596106"
+  ],
+  "name": "PawnKobold_PowerUp_anim",
+  "object_type": "AnimationClip",
+  "path_id": 6269921125500892115,
+  "typetree": {
+    "m_Bounds": {
+      "m_Center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_Extent": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    "m_ClipBindingConstant": {
+      "genericBindings": [],
+      "pptrCurveMapping": []
+    },
+    "m_Compressed": false,
+    "m_CompressedRotationCurves": [],
+    "m_EulerCurves": [],
+    "m_Events": [
+      {
+        "data": "",
+        "floatParameter": 0.0,
+        "functionName": "PlayCustomEventById",
+        "intParameter": 531770770,
+        "messageOptions": 0,
+        "objectReferenceParameter": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        },
+        "time": 26.066667556762695
+      }
+    ],
+    "m_FloatCurves": [
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "26.066667556762695",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "26.933332443237305",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "27.933332443237305",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal/Crystal (1)",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_Color.a",
+        "classID": 114,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "26.066667556762695",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "26.16666603088379",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "26.83333396911621",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "26.899999618530273",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "26.933332443237305",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "27.03333282470703",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "27.899999618530273",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "27.933332443237305",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.03333282470703",
+              "value": "0.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal/Crystal (1)",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": -7030229213176759517
+        }
+      },
+      {
+        "attribute": "m_Color.a",
+        "classID": 114,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "0.0",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.766666412353516",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.899999618530273",
+              "value": "0.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": -7030229213176759517
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "26.100000381469727",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "26.96666717529297",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal/Crystal (2)",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "26.100000381469727",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal/Crystal (3)",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "27.96666717529297",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal/Crystal (4)",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_Color.a",
+        "classID": 114,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "0.0",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.766666412353516",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.866666793823242",
+              "value": "0.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal/Crystal (4)",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": -7030229213176759517
+        }
+      },
+      {
+        "attribute": "m_Color.a",
+        "classID": 114,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "0.0",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.766666412353516",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.866666793823242",
+              "value": "0.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal/Crystal (2)",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": -7030229213176759517
+        }
+      },
+      {
+        "attribute": "m_Color.a",
+        "classID": 114,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "0.0",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.766666412353516",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.866666793823242",
+              "value": "0.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal/Crystal (3)",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": -7030229213176759517
+        }
+      },
+      {
+        "attribute": "InitialModule.startColor.maxColor.r",
+        "classID": 198,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "0.0",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.96666717529297",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Particle System",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "InitialModule.startColor.maxColor.g",
+        "classID": 198,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "0.0",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.96666717529297",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Particle System",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "InitialModule.startColor.maxColor.b",
+        "classID": 198,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "0.0",
+              "value": "1.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.96666717529297",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Particle System",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "28.83333396911621",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Particle System",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "28.866666793823242",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_5",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "28.866666793823242",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_4",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "28.866666793823242",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_3",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "28.866666793823242",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_2",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_IsActive",
+        "classID": 1,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "0.0",
+              "value": "0.0",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "inf",
+              "inWeight": "0.0",
+              "outSlope": "inf",
+              "outWeight": "0.0",
+              "time": "28.866666793823242",
+              "value": "1.0",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_1",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.x",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "-15.129030227661133",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "-15.129030227661133",
+              "outWeight": "0.2162206619977951",
+              "time": "28.866666793823242",
+              "value": "-6.036584377288818",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "5.187356472015381",
+              "inWeight": "0.20159481465816498",
+              "outSlope": "5.187356472015381",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "-8.300000190734863",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_1",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.x",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "21.847131729125977",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "21.847131729125977",
+              "outWeight": "0.31121423840522766",
+              "time": "28.866666793823242",
+              "value": "-2.430000066757202",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "1.5399999618530273",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_2",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.x",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "-18.10974884033203",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "-18.10974884033203",
+              "outWeight": "0.17419584095478058",
+              "time": "28.866666793823242",
+              "value": "-6.460000038146973",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "3.1917037963867188",
+              "inWeight": "0.2359447479248047",
+              "outSlope": "3.1917037963867188",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "-10.109999656677246",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_3",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.x",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "12.441901206970215",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "12.441901206970215",
+              "outWeight": "0.5503956079483032",
+              "time": "28.866666793823242",
+              "value": "-2.890000104904175",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "-4.032663345336914",
+              "inWeight": "0.3670240640640259",
+              "outSlope": "-4.032663345336914",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "-1.899999976158142",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_4",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.x",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "29.46449851989746",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "29.46449851989746",
+              "outWeight": "0.30265364050865173",
+              "time": "28.866666793823242",
+              "value": "-1.8200000524520874",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "2.700000047683716",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_5",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.y",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "16.331693649291992",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "16.331693649291992",
+              "outWeight": "0.4402881860733032",
+              "time": "28.866666793823242",
+              "value": "5.329999923706055",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "7.449999809265137",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_5",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.y",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "12.665498733520508",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "12.665498733520508",
+              "outWeight": "0.4494639039039612",
+              "time": "28.866666793823242",
+              "value": "7.260000228881836",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "-3.65919828414917",
+              "inWeight": "0.2729823887348175",
+              "outSlope": "-3.65919828414917",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "9.359999656677246",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_4",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.y",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "8.410332679748535",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "8.410332679748535",
+              "outWeight": "0.4494639039039612",
+              "time": "28.866666793823242",
+              "value": "5.880000114440918",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "-5.378761291503906",
+              "inWeight": "0.2791554629802704",
+              "outSlope": "-5.378761291503906",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "7.360000133514404",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_3",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.y",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "0.0",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "0.0",
+              "outWeight": "0.3333333432674408",
+              "time": "28.866666793823242",
+              "value": "3.180000066757202",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "-13.09553050994873",
+              "inWeight": "0.2969372272491455",
+              "outSlope": "-13.09553050994873",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "0.44999998807907104",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_2",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      },
+      {
+        "attribute": "m_AnchoredPosition.y",
+        "classID": 224,
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "-28.138587951660156",
+              "inWeight": "0.3333333432674408",
+              "outSlope": "-28.138587951660156",
+              "outWeight": "0.2399691790342331",
+              "time": "28.866666793823242",
+              "value": "3.259999990463257",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "7.685165882110596",
+              "inWeight": "0.17509037256240845",
+              "outSlope": "7.685165882110596",
+              "outWeight": "0.3333333432674408",
+              "time": "30.0",
+              "value": "-1.1100000143051147",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "flags": 0,
+        "path": "Crystal_1",
+        "script": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    ],
+    "m_HasGenericRootTransform": false,
+    "m_HasMotionFloatCurves": false,
+    "m_Legacy": true,
+    "m_MuscleClip": {
+      "m_AverageAngularSpeed": 0.0,
+      "m_AverageSpeed": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_Clip": {
+        "data": {
+          "m_ConstantClip": {
+            "data": []
+          },
+          "m_DenseClip": {
+            "m_BeginTime": 0.0,
+            "m_CurveCount": 0,
+            "m_FrameCount": 0,
+            "m_SampleArray": [],
+            "m_SampleRate": 0.0
+          },
+          "m_StreamedClip": {
+            "curveCount": 0,
+            "data": [],
+            "discreteCurveCount": 0
+          }
+        }
+      },
+      "m_CycleOffset": 0.0,
+      "m_DeltaPose": {
+        "m_DoFArray": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "m_GoalArray": [
+          {
+            "m_HintT": {
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            },
+            "m_HintWeightT": 0.0,
+            "m_WeightR": 0.0,
+            "m_WeightT": 0.0,
+            "m_X": {
+              "q": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+              "s": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "t": "{'x': 0.0, 'y': 0.0, 'z': 0.0}"
+            }
+          },
+          {
+            "m_HintT": {
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            },
+            "m_HintWeightT": 0.0,
+            "m_WeightR": 0.0,
+            "m_WeightT": 0.0,
+            "m_X": {
+              "q": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+              "s": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "t": "{'x': 0.0, 'y': 0.0, 'z': 0.0}"
+            }
+          },
+          {
+            "m_HintT": {
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            },
+            "m_HintWeightT": 0.0,
+            "m_WeightR": 0.0,
+            "m_WeightT": 0.0,
+            "m_X": {
+              "q": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+              "s": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "t": "{'x': 0.0, 'y': 0.0, 'z': 0.0}"
+            }
+          },
+          {
+            "m_HintT": {
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            },
+            "m_HintWeightT": 0.0,
+            "m_WeightR": 0.0,
+            "m_WeightT": 0.0,
+            "m_X": {
+              "q": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+              "s": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "t": "{'x': 0.0, 'y': 0.0, 'z': 0.0}"
+            }
+          }
+        ],
+        "m_LeftHandPose": {
+          "m_CloseOpen": 0.0,
+          "m_DoFArray": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "m_Grab": 0.0,
+          "m_GrabX": {
+            "q": {
+              "w": "1.0",
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            },
+            "s": {
+              "x": "1.0",
+              "y": "1.0",
+              "z": "1.0"
+            },
+            "t": {
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            }
+          },
+          "m_InOut": 0.0,
+          "m_Override": 0.0
+        },
+        "m_LookAtPosition": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_LookAtWeight": {
+          "w": 0.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "m_RightHandPose": {
+          "m_CloseOpen": 0.0,
+          "m_DoFArray": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "m_Grab": 0.0,
+          "m_GrabX": {
+            "q": {
+              "w": "1.0",
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            },
+            "s": {
+              "x": "1.0",
+              "y": "1.0",
+              "z": "1.0"
+            },
+            "t": {
+              "x": "0.0",
+              "y": "0.0",
+              "z": "0.0"
+            }
+          },
+          "m_InOut": 0.0,
+          "m_Override": 0.0
+        },
+        "m_RootX": {
+          "q": {
+            "w": 1.0,
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "s": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "t": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        },
+        "m_TDoFArray": [
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        ]
+      },
+      "m_HeightFromFeet": false,
+      "m_IndexArray": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "m_KeepOriginalOrientation": false,
+      "m_KeepOriginalPositionXZ": false,
+      "m_KeepOriginalPositionY": true,
+      "m_LeftFootStartX": {
+        "q": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "s": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "t": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "m_Level": 0.0,
+      "m_LoopBlend": false,
+      "m_LoopBlendOrientation": false,
+      "m_LoopBlendPositionXZ": false,
+      "m_LoopBlendPositionY": false,
+      "m_LoopTime": false,
+      "m_Mirror": false,
+      "m_OrientationOffsetY": 0.0,
+      "m_RightFootStartX": {
+        "q": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "s": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "t": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "m_StartAtOrigin": true,
+      "m_StartTime": 0.0,
+      "m_StartX": {
+        "q": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "s": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "t": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "m_StopTime": 1.0,
+      "m_StopX": {
+        "q": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "s": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        },
+        "t": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "m_ValueArrayDelta": [],
+      "m_ValueArrayReferencePose": []
+    },
+    "m_MuscleClipSize": 0,
+    "m_Name": "PawnKobold_PowerUp_anim",
+    "m_PPtrCurves": [],
+    "m_PositionCurves": [],
+    "m_RotationCurves": [
+      {
+        "curve": {
+          "m_Curve": {
+            "item_count": 868,
+            "preview": [
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.0",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.03333333507180214",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.06666667014360428",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.10000000894069672",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.13333334028720856",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.1666666716337204",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.20000000298023224",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.23333333432674408",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.2666666805744171",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.30000001192092896",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.3333333432674408",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.36666667461395264",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4000000059604645",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4333333373069763",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.46666666865348816",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.5",
+                "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 1.0}",
+                "weightedMode": "0"
+              }
+            ]
+          },
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal"
+      },
+      {
+        "curve": {
+          "m_Curve": {
+            "item_count": 901,
+            "preview": [
+              {
+                "inSlope": "{'x': 1.3969837731053758e-08, 'y': 1.1175870184843006e-07, 'z': 2.2351740369686013e-07, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.3969837731053758e-08, 'y': 1.1175870184843006e-07, 'z': 2.2351740369686013e-07, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.0",
+                "value": "{'x': -0.0038211210630834103, 'y': 0.01570194400846958, 'z': -0.10424130409955978, 'w': -0.9944207072257996}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.4924592995366766e-08, 'y': 1.9557772645839577e-07, 'z': 3.3527609843986284e-07, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.4924592995366766e-08, 'y': 1.9557772645839577e-07, 'z': 3.3527609843986284e-07, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.03333333507180214",
+                "value": "{'x': -0.003821120597422123, 'y': 0.01570194773375988, 'z': -0.10424129664897919, 'w': -0.9944207072257996}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 7.683410530034962e-08, 'y': 3.352760700181534e-07, 'z': 7.823108489901642e-07, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 7.683410530034962e-08, 'y': 3.352760700181534e-07, 'z': 7.823108489901642e-07, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.06666667014360428",
+                "value": "{'x': -0.0038211187347769737, 'y': 0.015701957046985626, 'z': -0.104241281747818, 'w': -0.9944207072257996}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.0826624929904938e-07, 'y': 5.308538675308228e-07, 'z': 1.1175870895385742e-06, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.0826624929904938e-07, 'y': 5.308538675308228e-07, 'z': 1.1175870895385742e-06, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.10000000894069672",
+                "value": "{'x': -0.0038211154751479626, 'y': 0.01570197008550167, 'z': -0.10424124449491501, 'w': -0.9944207072257996}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.4668331971279258e-07, 'y': 7.264316650434921e-07, 'z': 1.2293459121792694e-06, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.4668331971279258e-07, 'y': 7.264316650434921e-07, 'z': 1.2293459121792694e-06, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.13333334028720856",
+                "value": "{'x': -0.0038211115170270205, 'y': 0.01570199243724346, 'z': -0.10424120724201202, 'w': -0.9944207072257996}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.8859283557048911e-07, 'y': 8.661300512358139e-07, 'z': 1.6763808616815368e-06, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.8859283557048911e-07, 'y': 8.661300512358139e-07, 'z': 1.6763808616815368e-06, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.1666666716337204",
+                "value": "{'x': -0.003821105696260929, 'y': 0.01570201851427555, 'z': -0.10424116253852844, 'w': -0.9944207072257996}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.1653251280895347e-07, 'y': 1.0617078487484832e-06, 'z': 2.235174406450824e-06, 'w': -8.940697284742782e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.1653251280895347e-07, 'y': 1.0617078487484832e-06, 'z': 2.235174406450824e-06, 'w': -8.940697284742782e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.20000000298023224",
+                "value": "{'x': -0.003821098944172263, 'y': 0.015702050179243088, 'z': -0.10424109548330307, 'w': -0.9944207072257996}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.654268769219925e-07, 'y': 1.2293455711187562e-06, 'z': 2.6822085601452272e-06, 'w': -8.940697284742782e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.654268769219925e-07, 'y': 1.2293455711187562e-06, 'z': 2.6822085601452272e-06, 'w': -8.940697284742782e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.23333333432674408",
+                "value": "{'x': -0.0038210912607610226, 'y': 0.01570208929479122, 'z': -0.1042410135269165, 'w': -0.9944207668304443}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.0035147347007296e-07, 'y': 1.3969836345495423e-06, 'z': 2.905725978052942e-06, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.0035147347007296e-07, 'y': 1.3969836345495423e-06, 'z': 2.905725978052942e-06, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.2666666805744171",
+                "value": "{'x': -0.0038210812490433455, 'y': 0.015702132135629654, 'z': -0.10424091666936874, 'w': -0.9944207668304443}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.3178369562847365e-07, 'y': 1.5646220390408416e-06, 'z': 3.017485369127826e-06, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.3178369562847365e-07, 'y': 1.5646220390408416e-06, 'z': 3.017485369127826e-06, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.30000001192092896",
+                "value": "{'x': -0.0038210712373256683, 'y': 0.015702182427048683, 'z': -0.10424081981182098, 'w': -0.9944207668304443}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.7718567114097823e-07, 'y': 1.7322601024716278e-06, 'z': 3.4645202049432555e-06, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.7718567114097823e-07, 'y': 1.7322601024716278e-06, 'z': 3.4645202049432555e-06, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.3333333432674408",
+                "value": "{'x': -0.0038210591301321983, 'y': 0.01570223644375801, 'z': -0.10424071550369263, 'w': -0.9944207668304443}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 4.051253483794426e-07, 'y': 1.9557776340661803e-06, 'z': 4.023313977086218e-06, 'w': -8.940697284742782e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 4.051253483794426e-07, 'y': 1.9557776340661803e-06, 'z': 4.023313977086218e-06, 'w': -8.940697284742782e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.36666667461395264",
+                "value": "{'x': -0.0038210460916161537, 'y': 0.015702297911047935, 'z': -0.10424058884382248, 'w': -0.9944207668304443}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 4.3306502561790694e-07, 'y': 2.095476020258502e-06, 'z': 4.246831394993933e-06, 'w': -8.940697284742782e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 4.3306502561790694e-07, 'y': 2.095476020258502e-06, 'z': 4.246831394993933e-06, 'w': -8.940697284742782e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4000000059604645",
+                "value": "{'x': -0.0038210321217775345, 'y': 0.015702366828918457, 'z': -0.10424044728279114, 'w': -0.9944208264350891}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 4.749745698973129e-07, 'y': 2.2631140836892882e-06, 'z': 4.693866230809363e-06, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 4.749745698973129e-07, 'y': 2.2631140836892882e-06, 'z': 4.693866230809363e-06, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4333333373069763",
+                "value": "{'x': -0.0038210172206163406, 'y': 0.015702437609434128, 'z': -0.1042403057217598, 'w': -0.9944208264350891}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 5.168840857550094e-07, 'y': 2.4586918243585387e-06, 'z': 5.029142357670935e-06, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 5.168840857550094e-07, 'y': 2.4586918243585387e-06, 'z': 5.029142357670935e-06, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.46666666865348816",
+                "value": "{'x': -0.0038210004568099976, 'y': 0.015702517703175545, 'z': -0.10424013435840607, 'w': -0.9944208264350891}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 5.483159384311875e-07, 'y': 2.5983890736824833e-06, 'z': 5.0291400839341804e-06, 'w': -8.940689326664142e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 5.483159384311875e-07, 'y': 2.5983890736824833e-06, 'z': 5.0291400839341804e-06, 'w': -8.940689326664142e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.5",
+                "value": "{'x': -0.00382098276168108, 'y': 0.01570260152220726, 'z': -0.10423997044563293, 'w': -0.9944208264350891}",
+                "weightedMode": "0"
+              }
+            ]
+          },
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_1"
+      },
+      {
+        "curve": {
+          "m_Curve": {
+            "item_count": 901,
+            "preview": [
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.0",
+                "value": "{'x': -0.030866090208292007, 'y': 0.1269289255142212, 'z': -0.8424919843673706, 'w': -0.5226314663887024}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -5.587935092421503e-08, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -5.587935092421503e-08, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.03333333507180214",
+                "value": "{'x': -0.030866090208292007, 'y': 0.1269289255142212, 'z': -0.8424919843673706, 'w': -0.5226314663887024}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -1.676380350090767e-07, 'y': 2.235173752751507e-07, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -1.676380350090767e-07, 'y': 2.235173752751507e-07, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.06666667014360428",
+                "value": "{'x': -0.030866093933582306, 'y': 0.1269289255142212, 'z': -0.8424919843673706, 'w': -0.5226314663887024}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -2.7939677238464355e-07, 'y': 4.4703480739372026e-07, 'z': 1.7881394569485565e-06, 'w': -8.940697284742782e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -2.7939677238464355e-07, 'y': 4.4703480739372026e-07, 'z': 1.7881394569485565e-06, 'w': -8.940697284742782e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.10000000894069672",
+                "value": "{'x': -0.030866101384162903, 'y': 0.12692894041538239, 'z': -0.8424919843673706, 'w': -0.5226314663887024}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -2.79396800806353e-07, 'y': 6.705523105665634e-07, 'z': 1.7881394569485565e-06, 'w': -8.940697284742782e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -2.79396800806353e-07, 'y': 6.705523105665634e-07, 'z': 1.7881394569485565e-06, 'w': -8.940697284742782e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.13333334028720856",
+                "value": "{'x': -0.030866112560033798, 'y': 0.12692895531654358, 'z': -0.842491865158081, 'w': -0.5226315259933472}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -3.352761552832817e-07, 'y': 6.705523105665634e-07, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -3.352761552832817e-07, 'y': 6.705523105665634e-07, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.1666666716337204",
+                "value": "{'x': -0.030866120010614395, 'y': 0.12692898511886597, 'z': -0.842491865158081, 'w': -0.5226315259933472}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -5.029142471357773e-07, 'y': 6.705523105665634e-07, 'z': 8.940697284742782e-07, 'w': -8.940697284742782e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -5.029142471357773e-07, 'y': 6.705523105665634e-07, 'z': 8.940697284742782e-07, 'w': -8.940697284742782e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.20000000298023224",
+                "value": "{'x': -0.03086613491177559, 'y': 0.12692900002002716, 'z': -0.842491865158081, 'w': -0.5226315259933472}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -7.264314945132355e-07, 'y': 8.940695579440217e-07, 'z': 1.7881391158880433e-06, 'w': -2.682208332771552e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -7.264314945132355e-07, 'y': 8.940695579440217e-07, 'z': 1.7881391158880433e-06, 'w': -2.682208332771552e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.23333333432674408",
+                "value": "{'x': -0.03086615353822708, 'y': 0.12692902982234955, 'z': -0.8424918055534363, 'w': -0.5226315855979919}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -1.005828266897879e-06, 'y': 1.1175869758517365e-06, 'z': 1.7881391158880433e-06, 'w': -3.5762782317760866e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -1.005828266897879e-06, 'y': 1.1175869758517365e-06, 'z': 1.7881391158880433e-06, 'w': -3.5762782317760866e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.2666666805744171",
+                "value": "{'x': -0.03086618334054947, 'y': 0.12692905962467194, 'z': -0.8424917459487915, 'w': -0.5226317048072815}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -1.0617078487484832e-06, 'y': 1.3411046211331268e-06, 'z': 2.6822092422662536e-06, 'w': -2.6822092422662536e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -1.0617078487484832e-06, 'y': 1.3411046211331268e-06, 'z': 2.6822092422662536e-06, 'w': -2.6822092422662536e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.30000001192092896",
+                "value": "{'x': -0.030866220593452454, 'y': 0.12692910432815552, 'z': -0.8424916863441467, 'w': -0.522631824016571}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -8.381904308407684e-07, 'y': 1.3411046211331268e-06, 'z': 2.6822092422662536e-06, 'w': -1.7881394569485565e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -8.381904308407684e-07, 'y': 1.3411046211331268e-06, 'z': 2.6822092422662536e-06, 'w': -1.7881394569485565e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.3333333432674408",
+                "value": "{'x': -0.03086625412106514, 'y': 0.1269291490316391, 'z': -0.8424915671348572, 'w': -0.5226318836212158}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -9.499491397946258e-07, 'y': 1.5646220390408416e-06, 'z': 1.7881394569485565e-06, 'w': -2.6822092422662536e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -9.499491397946258e-07, 'y': 1.5646220390408416e-06, 'z': 1.7881394569485565e-06, 'w': -2.6822092422662536e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.36666667461395264",
+                "value": "{'x': -0.03086627647280693, 'y': 0.12692919373512268, 'z': -0.8424915075302124, 'w': -0.5226319432258606}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -1.117587203225412e-06, 'y': 1.7881394569485565e-06, 'z': 1.7881394569485565e-06, 'w': -2.6822092422662536e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -1.117587203225412e-06, 'y': 1.7881394569485565e-06, 'z': 1.7881394569485565e-06, 'w': -2.6822092422662536e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4000000059604645",
+                "value": "{'x': -0.030866317451000214, 'y': 0.12692925333976746, 'z': -0.8424914479255676, 'w': -0.5226320624351501}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -1.2293459121792694e-06, 'y': 1.7881394569485565e-06, 'z': 2.6822092422662536e-06, 'w': -3.576278913897113e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -1.2293459121792694e-06, 'y': 1.7881394569485565e-06, 'z': 2.6822092422662536e-06, 'w': -3.576278913897113e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4333333373069763",
+                "value": "{'x': -0.0308663509786129, 'y': 0.12692931294441223, 'z': -0.8424913883209229, 'w': -0.5226321220397949}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -1.3969839756100555e-06, 'y': 1.7881394569485565e-06, 'z': 3.576278913897113e-06, 'w': -4.470348812901648e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -1.3969839756100555e-06, 'y': 1.7881394569485565e-06, 'z': 3.576278913897113e-06, 'w': -4.470348812901648e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.46666666865348816",
+                "value": "{'x': -0.03086639940738678, 'y': 0.126929372549057, 'z': -0.8424912691116333, 'w': -0.5226323008537292}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -1.2852246982220095e-06, 'y': 2.011655851674732e-06, 'z': 2.682208332771552e-06, 'w': -2.682208332771552e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -1.2852246982220095e-06, 'y': 2.011655851674732e-06, 'z': 2.682208332771552e-06, 'w': -2.682208332771552e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.5",
+                "value": "{'x': -0.03086644411087036, 'y': 0.12692943215370178, 'z': -0.8424911499023438, 'w': -0.5226324200630188}",
+                "weightedMode": "0"
+              }
+            ]
+          },
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_2"
+      },
+      {
+        "curve": {
+          "m_Curve": {
+            "item_count": 901,
+            "preview": [
+              {
+                "inSlope": "{'x': 5.587935092421503e-08, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 5.587935092421503e-08, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.0",
+                "value": "{'x': 0.017831962555646896, 'y': -0.07331980764865875, 'z': 0.48665550351142883, 'w': -0.8703290224075317}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.3969837198146706e-07, 'y': 1.1175870184843006e-07, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.3969837198146706e-07, 'y': 1.1175870184843006e-07, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.03333333507180214",
+                "value": "{'x': 0.017831964418292046, 'y': -0.07331980764865875, 'z': 0.48665550351142883, 'w': -0.8703290224075317}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.632157756783272e-07, 'y': 1.4210854715202004e-14, 'z': 8.940695011006028e-07, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.632157756783272e-07, 'y': 1.4210854715202004e-14, 'z': 8.940695011006028e-07, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.06666667014360428",
+                "value": "{'x': 0.017831971868872643, 'y': -0.07331980019807816, 'z': 0.48665550351142883, 'w': -0.8703290224075317}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 4.7497451305389404e-07, 'y': 2.842170943040401e-14, 'z': 4.470346368634637e-07, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 4.7497451305389404e-07, 'y': 2.842170943040401e-14, 'z': 4.470346368634637e-07, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.10000000894069672",
+                "value": "{'x': 0.017831988632678986, 'y': -0.07331980764865875, 'z': 0.4866555631160736, 'w': -0.8703290224075317}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 7.264316650434921e-07, 'y': 0.0, 'z': 8.940697853176971e-07, 'w': 8.940697284742782e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 7.264316650434921e-07, 'y': 0.0, 'z': 8.940697853176971e-07, 'w': 8.940697284742782e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.13333334028720856",
+                "value": "{'x': 0.01783200353384018, 'y': -0.07331980019807816, 'z': 0.4866555333137512, 'w': -0.8703290224075317}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.0337681715100189e-06, 'y': 1.1175871605928478e-07, 'z': 1.7881394569485565e-06, 'w': 2.6822092422662536e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.0337681715100189e-06, 'y': 1.1175871605928478e-07, 'z': 1.7881394569485565e-06, 'w': 2.6822092422662536e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.1666666716337204",
+                "value": "{'x': 0.017832037061452866, 'y': -0.07331980764865875, 'z': 0.4866556227207184, 'w': -0.870328962802887}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.0337681715100189e-06, 'y': 3.352761552832817e-07, 'z': 1.3411046211331268e-06, 'w': 8.940697284742782e-07}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.0337681715100189e-06, 'y': 3.352761552832817e-07, 'z': 1.3411046211331268e-06, 'w': 8.940697284742782e-07}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.20000000298023224",
+                "value": "{'x': 0.0178320724517107, 'y': -0.07331979274749756, 'z': 0.48665565252304077, 'w': -0.8703288435935974}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.0337678304495057e-06, 'y': 3.35276041596444e-07, 'z': 1.3411043937594513e-06, 'w': -3.979039320256561e-13}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.0337678304495057e-06, 'y': 3.35276041596444e-07, 'z': 1.3411043937594513e-06, 'w': -3.979039320256561e-13}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.23333333432674408",
+                "value": "{'x': 0.017832105979323387, 'y': -0.07331978529691696, 'z': 0.48665571212768555, 'w': -0.8703289031982422}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.369043957311078e-06, 'y': 4.4703477897201083e-07, 'z': 2.2351741790771484e-06, 'w': 1.7881391158880433e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.369043957311078e-06, 'y': 4.4703477897201083e-07, 'z': 2.2351741790771484e-06, 'w': 1.7881391158880433e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.2666666805744171",
+                "value": "{'x': 0.017832141369581223, 'y': -0.07331977039575577, 'z': 0.48665574193000793, 'w': -0.8703288435935974}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.508742684563913e-06, 'y': 4.470348642371391e-07, 'z': 3.1292440780816833e-06, 'w': 1.7881394569485565e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.508742684563913e-06, 'y': 4.470348642371391e-07, 'z': 3.1292440780816833e-06, 'w': 1.7881394569485565e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.30000001192092896",
+                "value": "{'x': 0.0178321972489357, 'y': -0.07331975549459457, 'z': 0.4866558611392975, 'w': -0.8703287839889526}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.6484411844430724e-06, 'y': 3.352761552832817e-07, 'z': 3.1292440780816833e-06, 'w': 1.7881394569485565e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.6484411844430724e-06, 'y': 3.352761552832817e-07, 'z': 3.1292440780816833e-06, 'w': 1.7881394569485565e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.3333333432674408",
+                "value": "{'x': 0.01783224195241928, 'y': -0.07331974059343338, 'z': 0.48665595054626465, 'w': -0.8703287243843079}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.927837956827716e-06, 'y': 2.2351743211856956e-07, 'z': 3.1292440780816833e-06, 'w': 1.7881394569485565e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.927837956827716e-06, 'y': 2.2351743211856956e-07, 'z': 3.1292440780816833e-06, 'w': 1.7881394569485565e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.36666667461395264",
+                "value": "{'x': 0.017832307144999504, 'y': -0.07331973314285278, 'z': 0.4866560697555542, 'w': -0.8703286647796631}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.011656988543109e-06, 'y': 4.470348642371391e-07, 'z': 4.023313977086218e-06, 'w': 1.7881394569485565e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.011656988543109e-06, 'y': 4.470348642371391e-07, 'z': 4.023313977086218e-06, 'w': 1.7881394569485565e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4000000059604645",
+                "value": "{'x': 0.017832370474934578, 'y': -0.07331972569227219, 'z': 0.48665615916252136, 'w': -0.8703286051750183}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.095476020258502e-06, 'y': 5.58793601612706e-07, 'z': 4.023313977086218e-06, 'w': 1.7881394569485565e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.095476020258502e-06, 'y': 5.58793601612706e-07, 'z': 4.023313977086218e-06, 'w': 1.7881394569485565e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4333333373069763",
+                "value": "{'x': 0.01783244125545025, 'y': -0.0733197033405304, 'z': 0.4866563379764557, 'w': -0.8703285455703735}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.235174406450824e-06, 'y': 6.705523105665634e-07, 'z': 3.1292440780816833e-06, 'w': 2.6822092422662536e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.235174406450824e-06, 'y': 6.705523105665634e-07, 'z': 3.1292440780816833e-06, 'w': 2.6822092422662536e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.46666666865348816",
+                "value": "{'x': 0.01783251017332077, 'y': -0.0733196884393692, 'z': 0.48665642738342285, 'w': -0.8703284859657288}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.5983890736824833e-06, 'y': 6.70552083192888e-07, 'z': 4.917380920232972e-06, 'w': 1.7881394569485565e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.5983890736824833e-06, 'y': 6.70552083192888e-07, 'z': 4.917380920232972e-06, 'w': 1.7881394569485565e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.5",
+                "value": "{'x': 0.017832590267062187, 'y': -0.07331965863704681, 'z': 0.4866565465927124, 'w': -0.8703283667564392}",
+                "weightedMode": "0"
+              }
+            ]
+          },
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_3"
+      },
+      {
+        "curve": {
+          "m_Curve": {
+            "item_count": 901,
+            "preview": [
+              {
+                "inSlope": "{'x': 1.1175870184843006e-07, 'y': 0.0, 'z': 0.0, 'w': 1.3969837731053758e-08}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.1175870184843006e-07, 'y': 0.0, 'z': 0.0, 'w': 1.3969837731053758e-08}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.0",
+                "value": "{'x': 0.03620295226573944, 'y': -0.14888164401054382, 'z': 0.9881886839866638, 'w': -0.002614290453493595}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.2351740369686013e-07, 'y': 0.0, 'z': 0.0, 'w': 3.4924592995366766e-08}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.2351740369686013e-07, 'y': 0.0, 'z': 0.0, 'w': 3.4924592995366766e-08}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.03333333507180214",
+                "value": "{'x': 0.03620295599102974, 'y': -0.14888164401054382, 'z': 0.9881886839866638, 'w': -0.002614289987832308}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.911554244950821e-07, 'y': 0.0, 'z': 0.0, 'w': 6.286426668111744e-08}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.911554244950821e-07, 'y': 0.0, 'z': 0.0, 'w': 6.286426668111744e-08}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.06666667014360428",
+                "value": "{'x': 0.036202967166900635, 'y': -0.14888164401054382, 'z': 0.9881886839866638, 'w': -0.0026142881251871586}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 8.381903171539307e-07, 'y': 0.0, 'z': 0.0, 'w': 1.8510037307351013e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 8.381903171539307e-07, 'y': 0.0, 'z': 0.0, 'w': 1.8510037307351013e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.10000000894069672",
+                "value": "{'x': 0.03620298206806183, 'y': -0.14888164401054382, 'z': 0.9881886839866638, 'w': -0.002614285796880722}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.0617078487484832e-06, 'y': 0.0, 'z': 0.0, 'w': 1.8789434079735656e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.0617078487484832e-06, 'y': 0.0, 'z': 0.0, 'w': 1.8789434079735656e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.13333334028720856",
+                "value": "{'x': 0.03620302304625511, 'y': -0.14888164401054382, 'z': 0.9881886839866638, 'w': -0.002614164724946022}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.285225266656198e-06, 'y': -2.2351743211856956e-07, 'z': 0.0, 'w': 1.927837956827716e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.285225266656198e-06, 'y': -2.2351743211856956e-07, 'z': 0.0, 'w': 1.927837956827716e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.1666666716337204",
+                "value": "{'x': 0.0362030528485775, 'y': -0.14888164401054382, 'z': 0.9881886839866638, 'w': -0.0026141605339944363}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.508742684563913e-06, 'y': -2.2351743211856956e-07, 'z': 0.0, 'w': 1.9697474726854125e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.508742684563913e-06, 'y': -2.2351743211856956e-07, 'z': 0.0, 'w': 1.9697474726854125e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.20000000298023224",
+                "value": "{'x': 0.036203108727931976, 'y': -0.14888165891170502, 'z': 0.9881886839866638, 'w': -0.002614036202430725}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.6763804069341859e-06, 'y': 2.2351733264258655e-07, 'z': 0.0, 'w': 1.9697465631907107e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.6763804069341859e-06, 'y': 2.2351733264258655e-07, 'z': 0.0, 'w': 1.9697465631907107e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.23333333432674408",
+                "value": "{'x': 0.03620315343141556, 'y': -0.14888165891170502, 'z': 0.9881886839866638, 'w': -0.0026140292175114155}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.1234152427496156e-06, 'y': 2.2351733264258655e-07, 'z': 0.0, 'w': 3.771855972445337e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.1234152427496156e-06, 'y': 2.2351733264258655e-07, 'z': 0.0, 'w': 3.771855972445337e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.2666666805744171",
+                "value": "{'x': 0.03620322048664093, 'y': -0.14888164401054382, 'z': 0.9881886839866638, 'w': -0.0026139048859477043}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.3469331154046813e-06, 'y': 2.2351743211856956e-07, 'z': -8.940697284742782e-07, 'w': 3.834721155726584e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.3469331154046813e-06, 'y': 2.2351743211856956e-07, 'z': -8.940697284742782e-07, 'w': 3.834721155726584e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.30000001192092896",
+                "value": "{'x': 0.0362032949924469, 'y': -0.14888164401054382, 'z': 0.9881886839866638, 'w': -0.0026137777604162693}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.570450533312396e-06, 'y': 0.0, 'z': -8.940697284742782e-07, 'w': 3.862660832965048e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.570450533312396e-06, 'y': 0.0, 'z': -8.940697284742782e-07, 'w': 3.862660832965048e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.3333333432674408",
+                "value": "{'x': 0.036203376948833466, 'y': -0.14888162910938263, 'z': 0.988188624382019, 'w': -0.0026136492379009724}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.7380885967431823e-06, 'y': -2.2351743211856956e-07, 'z': 0.0, 'w': 3.869645752274664e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.7380885967431823e-06, 'y': -2.2351743211856956e-07, 'z': 0.0, 'w': 3.869645752274664e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.36666667461395264",
+                "value": "{'x': 0.03620346635580063, 'y': -0.14888164401054382, 'z': 0.988188624382019, 'w': -0.002613520249724388}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.185123432558612e-06, 'y': 0.0, 'z': 0.0, 'w': 5.657785095536383e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.185123432558612e-06, 'y': 0.0, 'z': 0.0, 'w': 5.657785095536383e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4000000059604645",
+                "value": "{'x': 0.03620355948805809, 'y': -0.14888164401054382, 'z': 0.988188624382019, 'w': -0.002613391261547804}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.352761495989398e-06, 'y': 0.0, 'z': -8.940697284742782e-07, 'w': 5.699694611394079e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.352761495989398e-06, 'y': 0.0, 'z': -8.940697284742782e-07, 'w': 5.699694611394079e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4333333373069763",
+                "value": "{'x': 0.03620367869734764, 'y': -0.14888164401054382, 'z': 0.988188624382019, 'w': -0.002613143064081669}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.5762791412707884e-06, 'y': 0.0, 'z': -8.940697284742782e-07, 'w': 5.73461920794216e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.5762791412707884e-06, 'y': 0.0, 'z': -8.940697284742782e-07, 'w': 5.73461920794216e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.46666666865348816",
+                "value": "{'x': 0.036203783005476, 'y': -0.14888164401054382, 'z': 0.9881885647773743, 'w': -0.0026130112819373608}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.743915385712171e-06, 'y': -2.2351723316660355e-07, 'z': 0.0, 'w': 5.762557066191221e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.743915385712171e-06, 'y': -2.2351723316660355e-07, 'z': 0.0, 'w': 5.762557066191221e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.5",
+                "value": "{'x': 0.03620391711592674, 'y': -0.14888164401054382, 'z': 0.9881885647773743, 'w': -0.002612760756164789}",
+                "weightedMode": "0"
+              }
+            ]
+          },
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_4"
+      },
+      {
+        "curve": {
+          "m_Curve": {
+            "item_count": 901,
+            "preview": [
+              {
+                "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.0",
+                "value": "{'x': 0.03489032760262489, 'y': -0.14346110820770264, 'z': 0.9522634148597717, 'w': 0.267200231552124}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -5.587935092421503e-08, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -5.587935092421503e-08, 'y': 0.0, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.03333333507180214",
+                "value": "{'x': 0.03489032760262489, 'y': -0.14346110820770264, 'z': 0.9522634148597717, 'w': 0.267200231552124}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -5.587935092421503e-08, 'y': -2.235173752751507e-07, 'z': 0.0, 'w': 0.0}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -5.587935092421503e-08, 'y': -2.235173752751507e-07, 'z': 0.0, 'w': 0.0}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.06666667014360428",
+                "value": "{'x': 0.034890323877334595, 'y': -0.14346110820770264, 'z': 0.9522634148597717, 'w': 0.267200231552124}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.6763807764164085e-07, 'y': -2.235173752751507e-07, 'z': 0.0, 'w': 1.7881394569485565e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.6763807764164085e-07, 'y': -2.235173752751507e-07, 'z': 0.0, 'w': 1.7881394569485565e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.10000000894069672",
+                "value": "{'x': 0.034890323877334595, 'y': -0.14346112310886383, 'z': 0.9522634148597717, 'w': 0.267200231552124}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.1175872316471214e-07, 'y': -2.2351743211856956e-07, 'z': 0.0, 'w': 1.7881394569485565e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.1175872316471214e-07, 'y': -2.2351743211856956e-07, 'z': 0.0, 'w': 1.7881394569485565e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.13333334028720856",
+                "value": "{'x': 0.03489033505320549, 'y': -0.14346112310886383, 'z': 0.9522634148597717, 'w': 0.2672003507614136}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -5.587935802964239e-08, 'y': -2.2351743211856956e-07, 'z': -8.940697284742782e-07, 'w': 1.3411046211331268e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -5.587935802964239e-08, 'y': -2.2351743211856956e-07, 'z': -8.940697284742782e-07, 'w': 1.3411046211331268e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.1666666716337204",
+                "value": "{'x': 0.03489033132791519, 'y': -0.14346113801002502, 'z': 0.9522634148597717, 'w': 0.2672003507614136}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': -5.587935802964239e-08, 'y': -4.470348642371391e-07, 'z': -8.940697284742782e-07, 'w': 1.3411046211331268e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': -5.587935802964239e-08, 'y': -4.470348642371391e-07, 'z': -8.940697284742782e-07, 'w': 1.3411046211331268e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.20000000298023224",
+                "value": "{'x': 0.03489033132791519, 'y': -0.14346113801002502, 'z': 0.952263355255127, 'w': 0.26720044016838074}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 5.5879308291650887e-08, 'y': -6.705521968797257e-07, 'z': 0.0, 'w': 1.7881386611406924e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 5.5879308291650887e-08, 'y': -6.705521968797257e-07, 'z': 0.0, 'w': 1.7881386611406924e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.23333333432674408",
+                "value": "{'x': 0.03489032760262489, 'y': -0.1434611678123474, 'z': 0.952263355255127, 'w': 0.26720044016838074}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.2351738948600541e-07, 'y': -2.2351733264258655e-07, 'z': -8.940697284742782e-07, 'w': 3.5762782317760866e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.2351738948600541e-07, 'y': -2.2351733264258655e-07, 'z': -8.940697284742782e-07, 'w': 3.5762782317760866e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.2666666805744171",
+                "value": "{'x': 0.03489033505320549, 'y': -0.1434611827135086, 'z': 0.952263355255127, 'w': 0.2672005593776703}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.2351743211856956e-07, 'y': -6.705523105665634e-07, 'z': -8.940697284742782e-07, 'w': 3.576278913897113e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.2351743211856956e-07, 'y': -6.705523105665634e-07, 'z': -8.940697284742782e-07, 'w': 3.576278913897113e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.30000001192092896",
+                "value": "{'x': 0.03489034250378609, 'y': -0.1434611827135086, 'z': 0.9522632956504822, 'w': 0.26720067858695984}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 1.6763807764164085e-07, 'y': -6.705523105665634e-07, 'z': -8.940697284742782e-07, 'w': 3.576278913897113e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 1.6763807764164085e-07, 'y': -6.705523105665634e-07, 'z': -8.940697284742782e-07, 'w': 3.576278913897113e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.3333333432674408",
+                "value": "{'x': 0.034890349954366684, 'y': -0.1434612274169922, 'z': 0.9522632956504822, 'w': 0.2672007977962494}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.911555097602104e-07, 'y': -4.470348642371391e-07, 'z': -1.7881394569485565e-06, 'w': 5.364418484532507e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.911555097602104e-07, 'y': -4.470348642371391e-07, 'z': -1.7881394569485565e-06, 'w': 5.364418484532507e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.36666667461395264",
+                "value": "{'x': 0.03489035367965698, 'y': -0.1434612274169922, 'z': 0.9522632360458374, 'w': 0.26720091700553894}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.79396800806353e-07, 'y': -8.940697284742782e-07, 'z': -8.940697284742782e-07, 'w': 4.9173836487170774e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.79396800806353e-07, 'y': -8.940697284742782e-07, 'z': -8.940697284742782e-07, 'w': 4.9173836487170774e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4000000059604645",
+                "value": "{'x': 0.03489037603139877, 'y': -0.14346125721931458, 'z': 0.9522631764411926, 'w': 0.26720115542411804}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 0.0, 'y': -6.705523105665634e-07, 'z': -8.940697284742782e-07, 'w': 2.6822092422662536e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 0.0, 'y': -6.705523105665634e-07, 'z': -8.940697284742782e-07, 'w': 2.6822092422662536e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.4333333373069763",
+                "value": "{'x': 0.034890372306108475, 'y': -0.14346128702163696, 'z': 0.9522631764411926, 'w': 0.2672012448310852}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 3.352761552832817e-07, 'y': -6.705523105665634e-07, 'z': -1.7881394569485565e-06, 'w': 4.9173836487170774e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 3.352761552832817e-07, 'y': -6.705523105665634e-07, 'z': -1.7881394569485565e-06, 'w': 4.9173836487170774e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.46666666865348816",
+                "value": "{'x': 0.03489037603139877, 'y': -0.14346130192279816, 'z': 0.9522631168365479, 'w': 0.26720133423805237}",
+                "weightedMode": "0"
+              },
+              {
+                "inSlope": "{'x': 2.2351748896198842e-07, 'y': -8.940693305703462e-07, 'z': -1.7881386611406924e-06, 'w': 5.364416665543104e-06}",
+                "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "outSlope": "{'x': 2.2351748896198842e-07, 'y': -8.940693305703462e-07, 'z': -1.7881386611406924e-06, 'w': 5.364416665543104e-06}",
+                "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408, 'w': 0.3333333432674408}",
+                "time": "0.5",
+                "value": "{'x': 0.034890394657850266, 'y': -0.14346133172512054, 'z': 0.9522630572319031, 'w': 0.26720157265663147}",
+                "weightedMode": "0"
+              }
+            ]
+          },
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_5"
+      }
+    ],
+    "m_SampleRate": 30.0,
+    "m_ScaleCurves": [
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "0.0",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "0.1666666716337204",
+              "value": "{'x': 1.1151832342147827, 'y': 1.1151832342147827, 'z': 1.1151832342147827}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "0.2666666805744171",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "26.0",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "26.066667556762695",
+              "value": "{'x': 1.1047120094299316, 'y': 1.1047120094299316, 'z': 1.1047120094299316}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "26.16666603088379",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "26.933332443237305",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "27.0",
+              "value": "{'x': 1.1047120094299316, 'y': 1.1047120094299316, 'z': 1.1047120094299316}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "27.100000381469727",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "27.933332443237305",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "28.0",
+              "value": "{'x': 1.1047120094299316, 'y': 1.1047120094299316, 'z': 1.1047120094299316}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "28.100000381469727",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "28.766666412353516",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "28.899999618530273",
+              "value": "{'x': 1.735670804977417, 'y': 1.735670804977417, 'z': 1.735670804977417}",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "0.0",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "28.866666793823242",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "29.66666603088379",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "30.0",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_5"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "0.0",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "28.866666793823242",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "29.66666603088379",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "30.0",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_4"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "0.0",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "28.866666793823242",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "29.66666603088379",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "30.0",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_3"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "0.0",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "28.866666793823242",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "29.66666603088379",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "30.0",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_2"
+      },
+      {
+        "curve": {
+          "m_Curve": [
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "0.0",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "28.866666793823242",
+              "value": "{'x': 1.0, 'y': 1.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "29.66666603088379",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            },
+            {
+              "inSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "inWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "outSlope": "{'x': 0.0, 'y': 0.0, 'z': 0.0}",
+              "outWeight": "{'x': 0.3333333432674408, 'y': 0.3333333432674408, 'z': 0.3333333432674408}",
+              "time": "30.0",
+              "value": "{'x': 0.0, 'y': 0.0, 'z': 1.0}",
+              "weightedMode": "0"
+            }
+          ],
+          "m_PostInfinity": 2,
+          "m_PreInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "path": "Crystal_1"
+      }
+    ],
+    "m_UseHighQualityCurve": true,
+    "m_WrapMode": 1
+  }
+}

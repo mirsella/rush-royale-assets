@@ -1,0 +1,647 @@
+{
+  "app_slug": "rush-royale",
+  "errors": [
+    {
+      "asset_file": "unity default resources",
+      "error": "error: unpack_from requires a buffer of at least 17248 bytes for unpacking 4 bytes at offset 17244 (actual buffer size is 17244)",
+      "object_type": "Shader",
+      "path": "/home/mirsella/dev/apks/apps/rush-royale/work/extracted/xapk/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90.apk",
+      "path_id": 17,
+      "recovery": {
+        "bucket": "shader",
+        "chunk_count": 3,
+        "decoded_strings": "recovered/shader/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Shader__Shader_unity default resources_17__unity default resources_17.decoded-strings.txt",
+        "decompressed_total_size": 58296,
+        "original_error": "error: unpack_from requires a buffer of at least 17248 bytes for unpacking 4 bytes at offset 17244 (actual buffer size is 17244)",
+        "program_text_chunk_count": 3,
+        "raw_omission_reason": "shader binary payload omitted from public dump",
+        "raw_omitted": true,
+        "raw_size": 18608,
+        "shader_binary_omitted": true,
+        "shader_recovery": "recovered/shader/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Shader__Shader_unity default resources_17__unity default resources_17.shader-recovery.json",
+        "string_count": 139,
+        "strings": "recovered/shader/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Shader__Shader_unity default resources_17__unity default resources_17.strings.txt",
+        "typetree": "recovered/shader/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Shader__Shader_unity default resources_17__unity default resources_17.typetree.json"
+      },
+      "source": "apk_com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90"
+    }
+  ],
+  "global_exports": {
+    "animations": 3328,
+    "animators": 29,
+    "atlas_metadata": 1890,
+    "audio": 1774,
+    "fonts": 17,
+    "materials": 279,
+    "meshes": 14,
+    "monobehaviours": 226,
+    "prefabs": 6427,
+    "shaders": 134,
+    "sprites": 27981,
+    "textassets": 4,
+    "texture_placeholders": 28,
+    "textures": 5343,
+    "typetrees": 7
+  },
+  "global_object_types": {
+    "Animation": 22923,
+    "AnimationClip": 3328,
+    "Animator": 142,
+    "AnimatorController": 29,
+    "AssetBundle": 33,
+    "AudioClip": 1774,
+    "AudioListener": 11,
+    "AudioManager": 1,
+    "AudioMixerController": 2,
+    "AudioMixerGroupController": 34,
+    "AudioMixerSnapshotController": 4,
+    "AudioSource": 1,
+    "BoxCollider": 212,
+    "BuildSettings": 1,
+    "Camera": 24,
+    "Canvas": 424,
+    "CanvasGroup": 3389,
+    "CanvasRenderer": 225395,
+    "CircleCollider2D": 15,
+    "ComputeShader": 6,
+    "CustomRenderTexture": 1,
+    "DelayedCallManager": 1,
+    "Font": 17,
+    "GameObject": 308402,
+    "GraphicsSettings": 1,
+    "InputManager": 1,
+    "LightingSettings": 6,
+    "LightmapSettings": 11,
+    "Material": 279,
+    "Mesh": 14,
+    "MeshFilter": 12,
+    "MeshRenderer": 214,
+    "MonoBehaviour": 400993,
+    "MonoManager": 1,
+    "MonoScript": 2367,
+    "NavMeshProjectSettings": 1,
+    "NavMeshSettings": 11,
+    "ParticleSystem": 20259,
+    "ParticleSystemRenderer": 20259,
+    "Physics2DSettings": 1,
+    "PhysicsManager": 1,
+    "PlayableDirector": 27,
+    "PlayerSettings": 1,
+    "PositionConstraint": 2,
+    "PreloadData": 11,
+    "QualitySettings": 1,
+    "RectTransform": 258673,
+    "RenderSettings": 11,
+    "RenderTexture": 1,
+    "ResourceManager": 1,
+    "RuntimeInitializeOnLoadManager": 1,
+    "ScriptMapper": 1,
+    "Shader": 129,
+    "SortingGroup": 1,
+    "SphereCollider": 46,
+    "Sprite": 27981,
+    "SpriteAtlas": 1890,
+    "SpriteMask": 98,
+    "SpriteRenderer": 26909,
+    "StreamingManager": 1,
+    "TagManager": 1,
+    "TextAsset": 4,
+    "Texture2D": 5371,
+    "TimeManager": 1,
+    "TrailRenderer": 529,
+    "Transform": 49729,
+    "VFXManager": 1,
+    "VideoClip": 1,
+    "VideoPlayer": 2
+  },
+  "global_recovered": {
+    "shader": 1
+  },
+  "layout": {
+    "model_previews": "previews/models",
+    "models": "models",
+    "path_index": "reports/path_index.json",
+    "style": "flat browse-first"
+  },
+  "model_previews": {
+    "command": [
+      "/usr/bin/blender",
+      "-b",
+      "--python",
+      "/home/mirsella/dev/apks/scripts/render_model_preview_blender.py",
+      "--",
+      "--batch-manifest",
+      "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/.render_manifest.json",
+      "--report-json",
+      "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/render_report.json",
+      "--fps",
+      "24",
+      "--resolution-x",
+      "512",
+      "--resolution-y",
+      "512",
+      "--orbit-turns",
+      "1.0",
+      "--min-frames",
+      "48"
+    ],
+    "discovered": 14,
+    "enabled": true,
+    "failure_items": [],
+    "failures": 0,
+    "items": [
+      {
+        "bounds_max": [
+          0.5,
+          1.0000001192092896,
+          0.5000001788139343
+        ],
+        "bounds_min": [
+          -0.5,
+          -1.0000001192092896,
+          -0.5000001788139343
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Capsule.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Capsule.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Capsule.obj",
+        "size": 21476,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          0.5,
+          0.5000000596046448,
+          0.5000000596046448
+        ],
+        "bounds_min": [
+          -0.5,
+          -0.5000000596046448,
+          -0.5000000596046448
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Cube.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Cube.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Cube.obj",
+        "size": 34816,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          0.5,
+          1.0000001192092896,
+          0.5000004172325134
+        ],
+        "bounds_min": [
+          -0.5000001192092896,
+          -1.0000001192092896,
+          -0.5000002384185791
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Cylinder.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Cylinder.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Cylinder.obj",
+        "size": 39617,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          1.0174009799957275,
+          1.069757103919983,
+          1.0697581768035889
+        ],
+        "bounds_min": [
+          -1.0174009799957275,
+          -1.069757103919983,
+          -1.0697581768035889
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Icosphere.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Icosphere.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Icosphere.obj",
+        "size": 19930,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          5.0,
+          7.549789984295785e-07,
+          5.0
+        ],
+        "bounds_min": [
+          -5.0,
+          -7.549789984295785e-07,
+          -5.0
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Plane.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Plane.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Plane.obj",
+        "size": 28326,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          0.5,
+          0.5,
+          7.549790126404332e-08
+        ],
+        "bounds_min": [
+          -0.5,
+          -0.5,
+          -7.549790126404332e-08
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Quad.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Quad.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Quad.obj",
+        "size": 8880,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          0.5,
+          0.5000000596046448,
+          0.5000000596046448
+        ],
+        "bounds_min": [
+          -0.5,
+          -0.5000000596046448,
+          -0.5000000596046448
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Sphere.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Sphere.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Sphere.obj",
+        "size": 6065,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          0.5,
+          2.345821599192277e-07,
+          1.5535674095153809
+        ],
+        "bounds_min": [
+          -0.5,
+          -2.345821599192277e-07,
+          -1.5535674095153809
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Wind__Wind01.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Wind__Wind01.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Wind__Wind01.obj",
+        "size": 20012,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          1.1246839761734009,
+          1.069627285003662,
+          1.257438063621521
+        ],
+        "bounds_min": [
+          -1.1246839761734009,
+          -1.069627285003662,
+          -1.257438063621521
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__icosahedron.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__icosahedron.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__icosahedron.obj",
+        "size": 21641,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          1.0,
+          1.0000001192092896,
+          1.0000005960464478
+        ],
+        "bounds_min": [
+          -1.000000238418579,
+          -1.0000001192092896,
+          -1.000000238418579
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pCylinder__pCylinder1.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pCylinder__pCylinder1.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pCylinder__pCylinder1.obj",
+        "size": 44672,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          0.5,
+          7.549790126404332e-08,
+          0.5
+        ],
+        "bounds_min": [
+          -0.5,
+          -7.549790126404332e-08,
+          -0.5
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pPlane__pPlane1.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pPlane__pPlane1.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pPlane__pPlane1.obj",
+        "size": 19243,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          1.0,
+          1.0000001192092896,
+          1.0000005960464478
+        ],
+        "bounds_min": [
+          -1.000000238418579,
+          -1.0000001192092896,
+          -1.000000238418579
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pSphere__pSphere1.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pSphere__pSphere1.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pSphere__pSphere1.obj",
+        "size": 7940,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          1.0,
+          2.000000238418579,
+          1.0000008344650269
+        ],
+        "bounds_min": [
+          -1.000000238418579,
+          -2.000000238418579,
+          -1.0000004768371582
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__polySurface__polySurface2.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__polySurface__polySurface2.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__polySurface__polySurface2.obj",
+        "size": 22397,
+        "status": "rendered"
+      },
+      {
+        "bounds_max": [
+          1.0,
+          1.0,
+          1.5099580252808664e-07
+        ],
+        "bounds_min": [
+          -1.0,
+          -1.0000001192092896,
+          -1.0000001192092896
+        ],
+        "frame_count": 48,
+        "frame_end": 48,
+        "frame_start": 1,
+        "input": "/home/mirsella/dev/apks/apps/rush-royale/work/public/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pyramid.obj",
+        "mesh_count": 1,
+        "output": "/home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pyramid.mp4",
+        "path": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pyramid.obj",
+        "size": 23461,
+        "status": "rendered"
+      }
+    ],
+    "output_tail": "Discovered: 14\nQueued: 14\nRendered: 14\nSkipped existing: 0\nFailures: 0\nReport: /home/mirsella/dev/apks/apps/rush-royale/work/public/previews/models/render_report.json\n",
+    "queued": 14,
+    "rendered": 14,
+    "renderer_output_tail": "13.115  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0020.png'\n00:13.133  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0021.png'\n00:13.153  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0022.png'\n00:13.172  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0023.png'\n00:13.190  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0024.png'\n00:13.208  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0025.png'\n00:13.226  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0026.png'\n00:13.244  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0027.png'\n00:13.262  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0028.png'\n00:13.280  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0029.png'\n00:13.297  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0030.png'\n00:13.316  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0031.png'\n00:13.334  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0032.png'\n00:13.353  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0033.png'\n00:13.372  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0034.png'\n00:13.390  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0035.png'\n00:13.408  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0036.png'\n00:13.425  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0037.png'\n00:13.444  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0038.png'\n00:13.462  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0039.png'\n00:13.482  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0040.png'\n00:13.501  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0041.png'\n00:13.519  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0042.png'\n00:13.538  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0043.png'\n00:13.556  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0044.png'\n00:13.575  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0045.png'\n00:13.594  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0046.png'\n00:13.613  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0047.png'\n00:13.632  render           | Saved: '/tmp/model_preview_88ogvg8w/frame_0048.png'\n[14/14] render com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pyramid.obj\n00:13.778  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0001.png'\n00:13.797  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0002.png'\n00:13.815  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0003.png'\n00:13.833  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0004.png'\n00:13.852  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0005.png'\n00:13.870  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0006.png'\n00:13.888  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0007.png'\n00:13.906  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0008.png'\n00:13.925  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0009.png'\n00:13.943  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0010.png'\n00:13.961  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0011.png'\n00:13.979  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0012.png'\n00:13.999  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0013.png'\n00:14.017  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0014.png'\n00:14.035  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0015.png'\n00:14.053  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0016.png'\n00:14.073  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0017.png'\n00:14.092  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0018.png'\n00:14.111  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0019.png'\n00:14.129  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0020.png'\n00:14.147  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0021.png'\n00:14.165  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0022.png'\n00:14.185  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0023.png'\n00:14.205  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0024.png'\n00:14.225  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0025.png'\n00:14.244  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0026.png'\n00:14.262  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0027.png'\n00:14.281  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0028.png'\n00:14.300  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0029.png'\n00:14.318  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0030.png'\n00:14.336  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0031.png'\n00:14.355  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0032.png'\n00:14.375  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0033.png'\n00:14.392  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0034.png'\n00:14.410  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0035.png'\n00:14.429  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0036.png'\n00:14.446  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0037.png'\n00:14.465  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0038.png'\n00:14.483  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0039.png'\n00:14.502  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0040.png'\n00:14.521  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0041.png'\n00:14.539  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0042.png'\n00:14.559  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0043.png'\n00:14.578  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0044.png'\n00:14.598  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0045.png'\n00:14.617  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0046.png'\n00:14.636  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0047.png'\n00:14.655  render           | Saved: '/tmp/model_preview_vk7ntzw2/frame_0048.png'\nBlender 5.1.1 (hash b70da489d7f4 built 2026-05-07 04:58:59)\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Capsule.obj' took 1.22 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Cube.obj' took 0.22 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Cylinder.obj' took 0.27 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Icosphere.obj' took 0.26 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Plane.obj' took 0.40 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Quad.obj' took 0.17 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Sphere.obj' took 0.85 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Wind__Wind01.obj' took 0.12 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__icosahedron.obj' took 0.15 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pCylinder__pCylinder1.obj' took 0.28 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pPlane__pPlane1.obj' took 0.41 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pSphere__pSphere1.obj' took 1.20 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__polySurface__polySurface2.obj' took 1.05 ms\nOBJ import of 'com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__pyramid.obj' took 0.11 ms\n",
+    "report": "previews/models/render_report.json",
+    "returncode": 0,
+    "settings": {
+      "fps": 24,
+      "min_frames": 48,
+      "orbit_turns": 1.0,
+      "resolution_x": 512,
+      "resolution_y": 512
+    },
+    "skipped": 0,
+    "skipped_items": []
+  },
+  "nested_apks": [
+    {
+      "apk": "work/extracted/xapk/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90.apk",
+      "extracted_to": "work/extracted/apks/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90",
+      "file_count": 3183,
+      "size": 903950481
+    }
+  ],
+  "notes": [
+    "This dump includes decoded Unity object exports from nested split APKs and useful raw Android media/config files.",
+    "Decoded assets are written to flat top-level browse folders instead of assets/<bucket>/<apk>/<nested-path>.",
+    "Native libraries, dex bytecode, Android signatures, and raw Unity container bundles are intentionally excluded from the public dump.",
+    "Text exports redact Google API-key-shaped strings before writing.",
+    "Container-indexed GameObject and MonoBehaviour typetrees are exported, but unreferenced scene components are skipped to avoid low-value dumps.",
+    "Failed Unity object exports are recovered in a second pass under recovered/ with typetrees, printable strings, and shader chunk analysis where available; raw/decompressed shader binaries are omitted from the public dump."
+  ],
+  "output_root": "/home/mirsella/dev/apks/apps/rush-royale/work/public",
+  "package_root": "/home/mirsella/dev/apks/apps/rush-royale",
+  "raw_assets": {
+    "copied": {
+      "configs": 8,
+      "fonts": 4,
+      "images": 1064,
+      "raw": 2,
+      "text": 1467
+    },
+    "errors": [],
+    "skipped": {
+      "not_asset": 126,
+      "suffix": 14,
+      "top_level": 153,
+      "unity_container": 345
+    }
+  },
+  "source_count": 1,
+  "sources": [
+    {
+      "bundle_names": [
+        "asia_fonts",
+        "bestie_hero_bundle",
+        "brother_hero_bundle",
+        "clan_dungeon_scene",
+        "common",
+        "cwa_scene",
+        "cwpvp_scene",
+        "dragon_hero_bundle",
+        "elementalist_hero_bundle",
+        "gadget_hero_bundle",
+        "gambler_hero_bundle",
+        "ice_hero_bundle",
+        "lobby_scene",
+        "manathief_hero_bundle",
+        "mary_hero_bundle",
+        "mermaid_hero_bundle",
+        "necromancer_hero_bundle",
+        "patch",
+        "pawns_bundle",
+        "pirat_hero_bundle",
+        "player_profile_bundle",
+        "pve_scene",
+        "pvp_scene",
+        "sounds",
+        "sounds_full_game",
+        "soyka_hero_bundle",
+        "sprites",
+        "sprites1",
+        "sprites2",
+        "sprites3",
+        "start_aab",
+        "tmp_materials",
+        "zeus_hero_bundle"
+      ],
+      "container_count": 44789,
+      "error_count": 1,
+      "exported": {
+        "animations": 3328,
+        "animators": 29,
+        "atlas_metadata": 1890,
+        "audio": 1774,
+        "fonts": 17,
+        "materials": 279,
+        "meshes": 14,
+        "monobehaviours": 226,
+        "prefabs": 6427,
+        "shaders": 134,
+        "sprites": 27981,
+        "textassets": 4,
+        "texture_placeholders": 28,
+        "textures": 5343,
+        "typetrees": 7
+      },
+      "label": "apk_com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90",
+      "object_count": 1382024,
+      "object_types": {
+        "Animation": 22923,
+        "AnimationClip": 3328,
+        "Animator": 142,
+        "AnimatorController": 29,
+        "AssetBundle": 33,
+        "AudioClip": 1774,
+        "AudioListener": 11,
+        "AudioManager": 1,
+        "AudioMixerController": 2,
+        "AudioMixerGroupController": 34,
+        "AudioMixerSnapshotController": 4,
+        "AudioSource": 1,
+        "BoxCollider": 212,
+        "BuildSettings": 1,
+        "Camera": 24,
+        "Canvas": 424,
+        "CanvasGroup": 3389,
+        "CanvasRenderer": 225395,
+        "CircleCollider2D": 15,
+        "ComputeShader": 6,
+        "CustomRenderTexture": 1,
+        "DelayedCallManager": 1,
+        "Font": 17,
+        "GameObject": 308402,
+        "GraphicsSettings": 1,
+        "InputManager": 1,
+        "LightingSettings": 6,
+        "LightmapSettings": 11,
+        "Material": 279,
+        "Mesh": 14,
+        "MeshFilter": 12,
+        "MeshRenderer": 214,
+        "MonoBehaviour": 400993,
+        "MonoManager": 1,
+        "MonoScript": 2367,
+        "NavMeshProjectSettings": 1,
+        "NavMeshSettings": 11,
+        "ParticleSystem": 20259,
+        "ParticleSystemRenderer": 20259,
+        "Physics2DSettings": 1,
+        "PhysicsManager": 1,
+        "PlayableDirector": 27,
+        "PlayerSettings": 1,
+        "PositionConstraint": 2,
+        "PreloadData": 11,
+        "QualitySettings": 1,
+        "RectTransform": 258673,
+        "RenderSettings": 11,
+        "RenderTexture": 1,
+        "ResourceManager": 1,
+        "RuntimeInitializeOnLoadManager": 1,
+        "ScriptMapper": 1,
+        "Shader": 129,
+        "SortingGroup": 1,
+        "SphereCollider": 46,
+        "Sprite": 27981,
+        "SpriteAtlas": 1890,
+        "SpriteMask": 98,
+        "SpriteRenderer": 26909,
+        "StreamingManager": 1,
+        "TagManager": 1,
+        "TextAsset": 4,
+        "Texture2D": 5371,
+        "TimeManager": 1,
+        "TrailRenderer": 529,
+        "Transform": 49729,
+        "VFXManager": 1,
+        "VideoClip": 1,
+        "VideoPlayer": 2
+      },
+      "path": "/home/mirsella/dev/apks/apps/rush-royale/work/extracted/xapk/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90.apk",
+      "recovered": {
+        "shader": 1
+      }
+    }
+  ],
+  "unitypy_version": "1.25.0",
+  "xapk_entry_count": 1,
+  "xapk_manifest": {
+    "name": "com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90",
+    "package_name": null,
+    "source_format": "apk",
+    "version_code": null,
+    "version_name": null
+  },
+  "xapk_path": "/home/mirsella/Downloads/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90.apk",
+  "xapk_top_level_assets": {
+    "copied": {}
+  }
+}

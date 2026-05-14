@@ -1,0 +1,29 @@
+{
+  "raw_errors": [],
+  "unity_errors": [
+    {
+      "asset_file": "unity default resources",
+      "error": "error: unpack_from requires a buffer of at least 17248 bytes for unpacking 4 bytes at offset 17244 (actual buffer size is 17244)",
+      "object_type": "Shader",
+      "path": "/home/mirsella/dev/apks/apps/rush-royale/work/extracted/xapk/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90.apk",
+      "path_id": 17,
+      "recovery": {
+        "bucket": "shader",
+        "chunk_count": 3,
+        "decoded_strings": "recovered/shader/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Shader__Shader_unity default resources_17__unity default resources_17.decoded-strings.txt",
+        "decompressed_total_size": 58296,
+        "original_error": "error: unpack_from requires a buffer of at least 17248 bytes for unpacking 4 bytes at offset 17244 (actual buffer size is 17244)",
+        "program_text_chunk_count": 3,
+        "raw_omission_reason": "shader binary payload omitted from public dump",
+        "raw_omitted": true,
+        "raw_size": 18608,
+        "shader_binary_omitted": true,
+        "shader_recovery": "recovered/shader/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Shader__Shader_unity default resources_17__unity default resources_17.shader-recovery.json",
+        "string_count": 139,
+        "strings": "recovered/shader/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Shader__Shader_unity default resources_17__unity default resources_17.strings.txt",
+        "typetree": "recovered/shader/com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90__Shader__Shader_unity default resources_17__unity default resources_17.typetree.json"
+      },
+      "source": "apk_com-my-defense-129053-74385877-5ad66b4f7b25b9b7203b4fe271fb3d90"
+    }
+  ]
+}
